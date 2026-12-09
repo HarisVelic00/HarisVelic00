@@ -7,3 +7,6 @@ I mainly work with **Python, React, TypeScript, Tailwind CSS, shadcn/ui, and Pos
 I'm interested in all things tech, especially **software development, AI, embedded systems, game development, and game modding**.
 
 Always curious, always learning, and always looking for something new to build, break, or mod. 🚀💡
+
+
+🔧 GitHub under renovation - cleaning up old repos, polishing projects, refactoring code, and making things less messy. Work in progress!
