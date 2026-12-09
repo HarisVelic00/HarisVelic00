@@ -9,4 +9,7 @@ I'm interested in all things tech, especially **software development, AI, embedd
 Always curious, always learning, and always looking for something new to build, break, or mod. 🚀💡
 
 
+
+
+
 🔧 GitHub under renovation - cleaning up old repos, polishing projects, refactoring code, and making things less messy. Work in progress!
